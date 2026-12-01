@@ -1,0 +1,22 @@
+검증 문서 수 = 951
+비교 대상 = 직접 구현한 NumPy TF-IDF, sklearn.feature_extraction.text.TfidfVectorizer
+라이브러리 = NumPy 2.2.6, scikit-learn 1.7.2
+공통 설정 = engine.tokenize, unigram, float64, use_idf=True, smooth_idf=True, norm=l2
+sklearn = tokenizer=tokenize, preprocessor=None, lowercase=False, token_pattern=None
+각 구현에서 전체 말뭉치의 어휘를 독립적으로 학습하고, 단어를 대조해 같은 열 순서로 정렬함.
+평균 절대오차는 값이 0인 셀을 포함한 전체 문서×어휘 행렬을 기준으로 계산함.
+판정 기준 = 행렬 및 IDF의 최대 절대오차가 각각 1e-06 이하
+
+[raw TF] sublinear_tf=False
+행렬 크기 = 951 × 1710
+최대 절대오차 = 2.220446049250e-16
+평균 절대오차 = 4.048445487377e-20
+IDF 최대 절대오차 = 0.000000000000e+00
+판정 = PASS
+
+[log TF] sublinear_tf=True
+행렬 크기 = 951 × 1710
+최대 절대오차 = 2.220446049250e-16
+평균 절대오차 = 4.139757390233e-20
+IDF 최대 절대오차 = 0.000000000000e+00
+판정 = PASS

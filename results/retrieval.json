@@ -1,0 +1,593 @@
+{
+  "queries": 12,
+  "documents": 951,
+  "topk": 5,
+  "metrics": {
+    "raw": {
+      "hits": 10,
+      "hit_at_5": 0.8333333333333334,
+      "mrr_at_5": 0.7916666666666666
+    },
+    "bm25": {
+      "hits": 11,
+      "hit_at_5": 0.9166666666666666,
+      "mrr_at_5": 0.85
+    },
+    "log": {
+      "hits": 10,
+      "hit_at_5": 0.8333333333333334,
+      "mrr_at_5": 0.7916666666666666
+    },
+    "double": {
+      "hits": 10,
+      "hit_at_5": 0.8333333333333334,
+      "mrr_at_5": 0.7916666666666666
+    }
+  },
+  "raw_tfidf_inverted_top5_agreement": 12,
+  "timing": {
+    "python": "3.12.16",
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "numpy": "2.2.6",
+    "rounds": 21,
+    "median_batch_ms_per_query": {
+      "tfidf": 0.0265,
+      "inverted": 0.0243
+    }
+  },
+  "per_query": [
+    {
+      "target_doc_id": "amazon-0007",
+      "query": "sending contacts one at a time",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0007",
+            "amazon-0210",
+            "amazon-0301",
+            "amazon-0147",
+            "amazon-0426"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0007",
+            "amazon-0210",
+            "amazon-0301",
+            "amazon-0147",
+            "amazon-0475"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0007",
+            "amazon-0210",
+            "amazon-0301",
+            "amazon-0147",
+            "amazon-0426"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0007",
+            "amazon-0210",
+            "amazon-0301",
+            "amazon-0147",
+            "amazon-0426"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0091",
+      "query": "expensive product difficult to use",
+      "rankings": {
+        "raw": {
+          "target_rank": null,
+          "top5_ids": [
+            "amazon-0588",
+            "amazon-0586",
+            "amazon-0569",
+            "amazon-0594",
+            "amazon-0652"
+          ]
+        },
+        "bm25": {
+          "target_rank": null,
+          "top5_ids": [
+            "amazon-0588",
+            "amazon-0652",
+            "amazon-0472",
+            "amazon-0586",
+            "amazon-0734"
+          ]
+        },
+        "log": {
+          "target_rank": null,
+          "top5_ids": [
+            "amazon-0588",
+            "amazon-0569",
+            "amazon-0586",
+            "amazon-0594",
+            "amazon-0652"
+          ]
+        },
+        "double": {
+          "target_rank": null,
+          "top5_ids": [
+            "amazon-0588",
+            "amazon-0569",
+            "amazon-0594",
+            "amazon-0652",
+            "amazon-0734"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0174",
+      "query": "iGo charger tips",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0174",
+            "amazon-0162",
+            "amazon-0892",
+            "amazon-0590",
+            "amazon-0630"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0174",
+            "amazon-0162",
+            "amazon-0892",
+            "amazon-0630",
+            "amazon-0110"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0174",
+            "amazon-0162",
+            "amazon-0892",
+            "amazon-0630",
+            "amazon-0110"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0174",
+            "amazon-0162",
+            "amazon-0892",
+            "amazon-0630",
+            "amazon-0110"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0255",
+      "query": "returned because of rubber smell",
+      "rankings": {
+        "raw": {
+          "target_rank": 2,
+          "top5_ids": [
+            "amazon-0790",
+            "amazon-0255",
+            "amazon-0267",
+            "amazon-0048",
+            "amazon-0285"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0255",
+            "amazon-0790",
+            "amazon-0267",
+            "amazon-0285",
+            "amazon-0542"
+          ]
+        },
+        "log": {
+          "target_rank": 2,
+          "top5_ids": [
+            "amazon-0790",
+            "amazon-0255",
+            "amazon-0267",
+            "amazon-0048",
+            "amazon-0285"
+          ]
+        },
+        "double": {
+          "target_rank": 2,
+          "top5_ids": [
+            "amazon-0790",
+            "amazon-0255",
+            "amazon-0267",
+            "amazon-0048",
+            "amazon-0285"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0340",
+      "query": "no signal reception boost",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0340",
+            "amazon-0333",
+            "amazon-0894",
+            "amazon-0122",
+            "amazon-0740"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0340",
+            "amazon-0333",
+            "amazon-0894",
+            "amazon-0122",
+            "amazon-0774"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0340",
+            "amazon-0333",
+            "amazon-0894",
+            "amazon-0122",
+            "amazon-0740"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0340",
+            "amazon-0333",
+            "amazon-0894",
+            "amazon-0122",
+            "amazon-0148"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0423",
+      "query": "weird color on phone screen",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0423",
+            "amazon-0682",
+            "amazon-0664",
+            "amazon-0201",
+            "amazon-0168"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0423",
+            "amazon-0682",
+            "amazon-0201",
+            "amazon-0664",
+            "amazon-0297"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0423",
+            "amazon-0682",
+            "amazon-0664",
+            "amazon-0201",
+            "amazon-0168"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0423",
+            "amazon-0682",
+            "amazon-0664",
+            "amazon-0201",
+            "amazon-0168"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0506",
+      "query": "can only hear sound in a quiet area",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0506",
+            "amazon-0044",
+            "amazon-0589",
+            "amazon-0667",
+            "amazon-0335"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0506",
+            "amazon-0044",
+            "amazon-0589",
+            "amazon-0357",
+            "amazon-0576"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0506",
+            "amazon-0044",
+            "amazon-0589",
+            "amazon-0667",
+            "amazon-0011"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0506",
+            "amazon-0044",
+            "amazon-0589",
+            "amazon-0667",
+            "amazon-0011"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0589",
+      "query": "hard to hear after two days",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0589",
+            "amazon-0048",
+            "amazon-0343",
+            "amazon-0730",
+            "amazon-0024"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0589",
+            "amazon-0048",
+            "amazon-0343",
+            "amazon-0730",
+            "amazon-0024"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0589",
+            "amazon-0048",
+            "amazon-0343",
+            "amazon-0730",
+            "amazon-0024"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0589",
+            "amazon-0048",
+            "amazon-0343",
+            "amazon-0730",
+            "amazon-0024"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0674",
+      "query": "detachable belt clip for easy access",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0674",
+            "amazon-0420",
+            "amazon-0594",
+            "amazon-0429",
+            "amazon-0476"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0674",
+            "amazon-0420",
+            "amazon-0795",
+            "amazon-0429",
+            "amazon-0594"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0674",
+            "amazon-0420",
+            "amazon-0594",
+            "amazon-0429",
+            "amazon-0476"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0674",
+            "amazon-0420",
+            "amazon-0594",
+            "amazon-0429",
+            "amazon-0476"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0759",
+      "query": "excellent audio quality",
+      "rankings": {
+        "raw": {
+          "target_rank": null,
+          "top5_ids": [
+            "amazon-0348",
+            "amazon-0341",
+            "amazon-0126",
+            "amazon-0173",
+            "amazon-0878"
+          ]
+        },
+        "bm25": {
+          "target_rank": 5,
+          "top5_ids": [
+            "amazon-0348",
+            "amazon-0173",
+            "amazon-0341",
+            "amazon-0152",
+            "amazon-0759"
+          ]
+        },
+        "log": {
+          "target_rank": null,
+          "top5_ids": [
+            "amazon-0348",
+            "amazon-0341",
+            "amazon-0126",
+            "amazon-0173",
+            "amazon-0878"
+          ]
+        },
+        "double": {
+          "target_rank": null,
+          "top5_ids": [
+            "amazon-0348",
+            "amazon-0341",
+            "amazon-0126",
+            "amazon-0152",
+            "amazon-0173"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0844",
+      "query": "charging current for two cellphones",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0844",
+            "amazon-0985",
+            "amazon-0024",
+            "amazon-0483",
+            "amazon-0616"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0844",
+            "amazon-0985",
+            "amazon-0024",
+            "amazon-0483",
+            "amazon-0850"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0844",
+            "amazon-0985",
+            "amazon-0024",
+            "amazon-0483",
+            "amazon-0616"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0844",
+            "amazon-0985",
+            "amazon-0024",
+            "amazon-0483",
+            "amazon-0616"
+          ]
+        }
+      }
+    },
+    {
+      "target_doc_id": "amazon-0929",
+      "query": "keeping track of bluetooth when not wearing it",
+      "rankings": {
+        "raw": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0929",
+            "amazon-0456",
+            "amazon-0776",
+            "amazon-0282",
+            "amazon-0045"
+          ]
+        },
+        "bm25": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0929",
+            "amazon-0456",
+            "amazon-0989",
+            "amazon-0282",
+            "amazon-0776"
+          ]
+        },
+        "log": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0929",
+            "amazon-0456",
+            "amazon-0776",
+            "amazon-0282",
+            "amazon-0045"
+          ]
+        },
+        "double": {
+          "target_rank": 1,
+          "top5_ids": [
+            "amazon-0929",
+            "amazon-0456",
+            "amazon-0776",
+            "amazon-0282",
+            "amazon-0045"
+          ]
+        }
+      }
+    }
+  ]
+}

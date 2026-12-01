@@ -1,0 +1,3381 @@
+{
+  "versions": {
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2"
+  },
+  "split": {
+    "test_fraction": 0.2,
+    "stratified": true,
+    "random_state": 42,
+    "train_size": 760,
+    "test_size": 191,
+    "train_label_counts": {
+      "negative": 382,
+      "positive": 378
+    },
+    "test_label_counts": {
+      "negative": 96,
+      "positive": 95
+    }
+  },
+  "classifier": {
+    "name": "LogisticRegression",
+    "params": {
+      "solver": "liblinear",
+      "C": 1.0,
+      "max_iter": 1000,
+      "random_state": 42
+    }
+  },
+  "confusion_labels": [
+    "negative",
+    "positive"
+  ],
+  "runs": {
+    "raw": {
+      "vocabulary_size": 1483,
+      "accuracy": 0.7539267015706806,
+      "macro_f1": 0.7492808267001816,
+      "confusion_matrix": [
+        [
+          85,
+          11
+        ],
+        [
+          36,
+          59
+        ]
+      ],
+      "incorrect": 47
+    },
+    "log": {
+      "vocabulary_size": 1483,
+      "accuracy": 0.7539267015706806,
+      "macro_f1": 0.7499791115443531,
+      "confusion_matrix": [
+        [
+          84,
+          12
+        ],
+        [
+          35,
+          60
+        ]
+      ],
+      "incorrect": 47
+    },
+    "double": {
+      "vocabulary_size": 1483,
+      "accuracy": 0.7539267015706806,
+      "macro_f1": 0.7499791115443531,
+      "confusion_matrix": [
+        [
+          84,
+          12
+        ],
+        [
+          35,
+          60
+        ]
+      ],
+      "incorrect": 47
+    }
+  },
+  "test_predictions": [
+    {
+      "doc_id": "amazon-0661",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0813",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0624",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0419",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0985",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0773",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0493",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0125",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0361",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0136",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0303",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0122",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0735",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0706",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0497",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0195",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0997",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0704",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0420",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0927",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0449",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0575",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0235",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0037",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0827",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0734",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0257",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0500",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0797",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0953",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0724",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0668",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0744",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0077",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0024",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0358",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0526",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0415",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0467",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0974",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0936",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0414",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0318",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0567",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0207",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0330",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0570",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0391",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0225",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0427",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0365",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0350",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0418",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0895",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0810",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0326",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0814",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0236",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0097",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0586",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0304",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0153",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0464",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0665",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0385",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0161",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0052",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0883",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0627",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0988",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0204",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0507",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0517",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0089",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0826",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0644",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0079",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0718",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0941",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0537",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0585",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0590",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0720",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0654",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0675",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0688",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0070",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0774",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0511",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0347",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0475",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0179",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0221",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0382",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0782",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0287",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0360",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0900",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0455",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0445",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0430",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0190",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0560",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0183",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0124",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0431",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0214",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0378",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0212",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0699",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0483",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0513",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0328",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0942",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0192",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0334",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0127",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0987",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0363",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0563",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0831",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0075",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0956",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0042",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0991",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0578",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0711",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0030",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0922",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0554",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0189",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0087",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0019",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0820",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0684",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0587",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0959",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-1000",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0610",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0805",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0547",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0645",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0206",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0403",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0655",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0296",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0294",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0324",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0794",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0528",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0669",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0444",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0008",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0438",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0529",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0919",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0767",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0929",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0110",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0580",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0867",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0107",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0876",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0925",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0492",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0562",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0441",
+      "actual": "negative",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0980",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0109",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0044",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0197",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0516",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0472",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0949",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0700",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0364",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0508",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0196",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0778",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0545",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0193",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0924",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0651",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0835",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0228",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0896",
+      "actual": "positive",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0074",
+      "actual": "positive",
+      "raw": "positive",
+      "log": "positive",
+      "double": "positive"
+    },
+    {
+      "doc_id": "amazon-0790",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0450",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0006",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    },
+    {
+      "doc_id": "amazon-0691",
+      "actual": "negative",
+      "raw": "negative",
+      "log": "negative",
+      "double": "negative"
+    }
+  ],
+  "raw_misclassifications": [
+    {
+      "doc_id": "amazon-0813",
+      "text": "Battery charge-life is quite long.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.3344606434180304,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.07973831021345397,
+      "top_positive": [
+        {
+          "term": "long",
+          "tfidf": 0.45186274954126876,
+          "coefficient": 0.4127127053372814,
+          "contribution": 0.18648949780431942
+        },
+        {
+          "term": "life",
+          "tfidf": 0.4443547933652572,
+          "coefficient": 0.20065215668940015,
+          "contribution": 0.0891607476240116
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "charge",
+          "tfidf": 0.45186274954126876,
+          "coefficient": -0.43642258973295356,
+          "contribution": -0.19720311135865348
+        },
+        {
+          "term": "quite",
+          "tfidf": 0.5198964195402415,
+          "coefficient": -0.21913327009254688,
+          "contribution": -0.1139266025232598
+        },
+        {
+          "term": "battery",
+          "tfidf": 0.3519895477376654,
+          "coefficient": -0.12573907959578792,
+          "contribution": -0.0442588417598717
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0125",
+      "text": "Gets the job done.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.06385763096633323,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.1908647022382432,
+      "top_positive": [
+        {
+          "term": "gets",
+          "tfidf": 0.5303706974310589,
+          "coefficient": 0.14724184800988202,
+          "contribution": 0.0780927616200391
+        },
+        {
+          "term": "done",
+          "tfidf": 0.6300941857097861,
+          "coefficient": 0.11359412689867954,
+          "contribution": 0.0715749988896376
+        },
+        {
+          "term": "job",
+          "tfidf": 0.5671756698248027,
+          "coefficient": 0.0726352414610662,
+          "contribution": 0.04119694172856651
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0303",
+      "text": "Someone shouldve invented this sooner.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.25472233320457643,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.0,
+      "top_positive": [],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "someone": 1,
+        "shouldve": 1,
+        "invented": 1,
+        "sooner": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0420",
+      "text": "The plastic breaks really easy on this clip.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.27239793144528474,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.5271202646498612,
+      "top_positive": [
+        {
+          "term": "easy",
+          "tfidf": 0.37505240791351663,
+          "coefficient": 1.4757404122960418,
+          "contribution": 0.5534799950869163
+        },
+        {
+          "term": "really",
+          "tfidf": 0.34943734803825854,
+          "coefficient": 0.48717013802579523,
+          "contribution": 0.17023544107516625
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "plastic",
+          "tfidf": 0.4586878954548204,
+          "coefficient": -0.1852619901097032,
+          "contribution": -0.08497743235119151
+        },
+        {
+          "term": "breaks",
+          "tfidf": 0.528443552550901,
+          "coefficient": -0.15805009439623458,
+          "contribution": -0.08352055336375146
+        },
+        {
+          "term": "clip",
+          "tfidf": 0.4975761825538607,
+          "coefficient": -0.056468108366977424,
+          "contribution": -0.028097185797278348
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0575",
+      "text": "I've had no trouble accessing the Internet, downloading ringtones or performing any of the functions.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.23084585764733126,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.023876475557245175,
+      "top_positive": [
+        {
+          "term": "any",
+          "tfidf": 0.3638051148678202,
+          "coefficient": 0.8278768234299414,
+          "contribution": 0.3011858228443359
+        },
+        {
+          "term": "ringtones",
+          "tfidf": 0.5012029471295898,
+          "coefficient": 0.021546196201973747,
+          "contribution": 0.010799017035861617
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "trouble",
+          "tfidf": 0.5322953051545469,
+          "coefficient": -0.26874864304858165,
+          "contribution": -0.14305364096141518
+        },
+        {
+          "term": "no",
+          "tfidf": 0.3638051148678202,
+          "coefficient": -0.36613271161482475,
+          "contribution": -0.1332009532058978
+        },
+        {
+          "term": "internet",
+          "tfidf": 0.44805021001118356,
+          "coefficient": -0.026456343264170134,
+          "contribution": -0.01185377015563939
+        }
+      ],
+      "out_of_vocabulary": {
+        "accessing": 1,
+        "downloading": 1,
+        "performing": 1,
+        "functions": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0734",
+      "text": "Arrived quickly and much less expensive than others being sold.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.08498041214349156,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.16974192106108488,
+      "top_positive": [
+        {
+          "term": "arrived",
+          "tfidf": 0.4640765000109082,
+          "coefficient": 0.19707910536501022,
+          "contribution": 0.09145978144307494
+        },
+        {
+          "term": "quickly",
+          "tfidf": 0.42780639544980725,
+          "coefficient": 0.12598030099959584,
+          "contribution": 0.053895178468318844
+        },
+        {
+          "term": "others",
+          "tfidf": 0.4640765000109082,
+          "coefficient": 0.09770197615357654,
+          "contribution": 0.045341191137501013
+        },
+        {
+          "term": "less",
+          "tfidf": 0.49286570161465976,
+          "coefficient": 0.050176935478199625,
+          "contribution": 0.024730490509336372
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "much",
+          "tfidf": 0.37859093023920065,
+          "coefficient": -0.12067040398533016,
+          "contribution": -0.04568472049714629
+        }
+      ],
+      "out_of_vocabulary": {
+        "expensive": 1,
+        "sold": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0257",
+      "text": "The cable looks so thin and flimsy, it is scary.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.1633616353695917,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.41808396857416813,
+      "top_positive": [
+        {
+          "term": "so",
+          "tfidf": 0.3622905413613848,
+          "coefficient": 1.0497887864021944,
+          "contribution": 0.38032854774076214
+        },
+        {
+          "term": "looks",
+          "tfidf": 0.4689568458691211,
+          "coefficient": 0.13038824325828158,
+          "contribution": 0.06114645929681942
+        },
+        {
+          "term": "cable",
+          "tfidf": 0.5388966447267717,
+          "coefficient": 0.08518299588820549,
+          "contribution": 0.045904830671928326
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "flimsy",
+          "tfidf": 0.5986780826577732,
+          "coefficient": -0.11574813099505742,
+          "contribution": -0.06929586913534175
+        }
+      ],
+      "out_of_vocabulary": {
+        "thin": 1,
+        "scary": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0797",
+      "text": "Five star Plus, plus.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.5481141770378029,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.2933918438332264,
+      "top_positive": [],
+      "top_negative": [
+        {
+          "term": "star",
+          "tfidf": 1.0,
+          "coefficient": -0.2933918438332264,
+          "contribution": -0.2933918438332264
+        }
+      ],
+      "out_of_vocabulary": {
+        "plus": 2,
+        "five": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0668",
+      "text": "Looks good in the picture, but this case was a huge disappointment!!",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.15146751353390636,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.4061898467384828,
+      "top_positive": [
+        {
+          "term": "good",
+          "tfidf": 0.3089955584906632,
+          "coefficient": 2.349042804550271,
+          "contribution": 0.7258437933104848
+        },
+        {
+          "term": "case",
+          "tfidf": 0.38713133223632584,
+          "coefficient": 0.6247536170891441,
+          "contribution": 0.24186170010318375
+        },
+        {
+          "term": "looks",
+          "tfidf": 0.4723333875503985,
+          "coefficient": 0.13038824325828158,
+          "contribution": 0.061586720634929544
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "disappointment",
+          "tfidf": 0.5233928678647218,
+          "coefficient": -0.7702120068014362,
+          "contribution": -0.4031234711036463
+        },
+        {
+          "term": "picture",
+          "tfidf": 0.5075550741618859,
+          "coefficient": -0.43340891935661374,
+          "contribution": -0.21997889620646893
+        }
+      ],
+      "out_of_vocabulary": {
+        "huge": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0024",
+      "text": "I have yet to run this new battery below two bars and that's three days without charging.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.5411206534908637,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.2863983202862873,
+      "top_positive": [
+        {
+          "term": "without",
+          "tfidf": 0.30372046456353896,
+          "coefficient": 0.3647562918665305,
+          "contribution": 0.11078395041817646
+        },
+        {
+          "term": "new",
+          "tfidf": 0.24203190259402144,
+          "coefficient": 0.4274813423538477,
+          "contribution": 0.103464122613348
+        },
+        {
+          "term": "run",
+          "tfidf": 0.34990921466811487,
+          "coefficient": 0.13132736071961465,
+          "contribution": 0.0459526536538366
+        },
+        {
+          "term": "yet",
+          "tfidf": 0.32947036714618555,
+          "coefficient": 0.025283463059913885,
+          "contribution": 0.008330151857076848
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "days",
+          "tfidf": 0.28675943733298154,
+          "coefficient": -0.6370797635799468,
+          "contribution": -0.18268863454041445
+        },
+        {
+          "term": "three",
+          "tfidf": 0.29452992652523674,
+          "coefficient": -0.28003351311501024,
+          "contribution": -0.08247825004236789
+        },
+        {
+          "term": "charging",
+          "tfidf": 0.32947036714618555,
+          "coefficient": -0.23455910465749816,
+          "contribution": -0.07728027432898647
+        },
+        {
+          "term": "two",
+          "tfidf": 0.25958948590428793,
+          "coefficient": -0.26758569247038133,
+          "contribution": -0.06946243234372917
+        },
+        {
+          "term": "below",
+          "tfidf": 0.34990921466811487,
+          "coefficient": -0.16787884271734094,
+          "contribution": -0.05874235401461674
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0526",
+      "text": "REALLY UGLY.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.2324478048212188,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.48717013802579523,
+      "top_positive": [
+        {
+          "term": "really",
+          "tfidf": 1.0,
+          "coefficient": 0.48717013802579523,
+          "contribution": 0.48717013802579523
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "ugly": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0974",
+      "text": "Lousy product.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.2738740016408196,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.528596334845396,
+      "top_positive": [
+        {
+          "term": "product",
+          "tfidf": 1.0,
+          "coefficient": 0.528596334845396,
+          "contribution": 0.528596334845396
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "lousy": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0318",
+      "text": "This is definitely a must have if your state does not allow cell phone usage while driving.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.3661130453963483,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.11139071219177177,
+      "top_positive": [
+        {
+          "term": "cell",
+          "tfidf": 0.4259944184191006,
+          "coefficient": 0.5664488559565541,
+          "contribution": 0.24130405095737714
+        },
+        {
+          "term": "definitely",
+          "tfidf": 0.5919306102727605,
+          "coefficient": 0.34299452761788374,
+          "contribution": 0.20302896005307114
+        },
+        {
+          "term": "driving",
+          "tfidf": 0.5919306102727605,
+          "coefficient": 0.2189226119346891,
+          "contribution": 0.12958699528500725
+        },
+        {
+          "term": "phone",
+          "tfidf": 0.24791342692990384,
+          "coefficient": 0.32719600840156293,
+          "contribution": 0.08111628372061708
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "not",
+          "tfidf": 0.2372846254351047,
+          "coefficient": -3.229990147075313,
+          "contribution": -0.7664270022078444
+        }
+      ],
+      "out_of_vocabulary": {
+        "state": 1,
+        "allow": 1,
+        "usage": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0207",
+      "text": "The \"1.2\" mega pixel camera, being a part of a phone, is reasonably good7.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.15787118404843442,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.09685114915614201,
+      "top_positive": [
+        {
+          "term": "reasonably",
+          "tfidf": 0.4949086984902105,
+          "coefficient": 0.24007367615820055,
+          "contribution": 0.11881455060921532
+        },
+        {
+          "term": "phone",
+          "tfidf": 0.22013715848523063,
+          "coefficient": 0.32719600840156293,
+          "contribution": 0.07202799955722972
+        },
+        {
+          "term": "camera",
+          "tfidf": 0.4117215771247695,
+          "coefficient": 0.12865624134196627,
+          "contribution": 0.052970550592259316
+        },
+        {
+          "term": "2",
+          "tfidf": 0.3475640297609406,
+          "coefficient": 0.06667256286362572,
+          "contribution": 0.02317298462337139
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "1",
+          "tfidf": 0.45622888979053194,
+          "coefficient": -0.2639493426093928,
+          "contribution": -0.12042131553962403
+        },
+        {
+          "term": "part",
+          "tfidf": 0.45622888979053194,
+          "coefficient": -0.10896640216960983,
+          "contribution": -0.049713620686309704
+        }
+      ],
+      "out_of_vocabulary": {
+        "mega": 1,
+        "pixel": 1,
+        "good7": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0391",
+      "text": "Exactly what I wanted.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.033935943280392566,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.22078638992418387,
+      "top_positive": [
+        {
+          "term": "exactly",
+          "tfidf": 0.7432408270053044,
+          "coefficient": 0.27890606545266455,
+          "contribution": 0.20729437474383394
+        },
+        {
+          "term": "wanted",
+          "tfidf": 0.6690239704767468,
+          "coefficient": 0.020166714162327418,
+          "contribution": 0.013492015180349929
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0427",
+      "text": "every thing on phone work perfectly, she like it.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.14996346557789939,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.10475886762667702,
+      "top_positive": [
+        {
+          "term": "perfectly",
+          "tfidf": 0.4815063196229573,
+          "coefficient": 0.7831087150126672,
+          "contribution": 0.37707179523041273
+        },
+        {
+          "term": "like",
+          "tfidf": 0.37826717775244917,
+          "coefficient": 0.3936952256600184,
+          "contribution": 0.14892198190502878
+        },
+        {
+          "term": "phone",
+          "tfidf": 0.23958365805554316,
+          "coefficient": 0.32719600840156293,
+          "contribution": 0.07839081659401868
+        },
+        {
+          "term": "every",
+          "tfidf": 0.49653128567101196,
+          "coefficient": 0.13922428567160727,
+          "contribution": 0.06912921356115141
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "work",
+          "tfidf": 0.36726296807032,
+          "coefficient": -0.8498537931944556,
+          "contribution": -0.3121198265144157
+        },
+        {
+          "term": "thing",
+          "tfidf": 0.43155517819294814,
+          "coefficient": -0.594675087028564,
+          "contribution": -0.25663511314951887
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0365",
+      "text": "It definitely was not as good as my S11.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.04353805903748756,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.21118427416708885,
+      "top_positive": [
+        {
+          "term": "good",
+          "tfidf": 0.4295331662780213,
+          "coefficient": 2.349042804550271,
+          "contribution": 1.008991793561081
+        },
+        {
+          "term": "definitely",
+          "tfidf": 0.8382114535381191,
+          "coefficient": 0.34299452761788374,
+          "contribution": 0.28750194155020686
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "not",
+          "tfidf": 0.3360101460145083,
+          "coefficient": -3.229990147075313,
+          "contribution": -1.0853094609441991
+        }
+      ],
+      "out_of_vocabulary": {
+        "s11": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0350",
+      "text": "I was sitting in my vehicle, with the cradle on my belt, and the headset lost signal.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.0986979036980386,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.35342023690261504,
+      "top_positive": [
+        {
+          "term": "headset",
+          "tfidf": 0.42056550820630606,
+          "coefficient": 0.8190484012869915,
+          "contribution": 0.3444635071328261
+        },
+        {
+          "term": "belt",
+          "tfidf": 0.6530869047246886,
+          "coefficient": 0.12903104131992182,
+          "contribution": 0.08426848338903113
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "signal",
+          "tfidf": 0.6297635653039138,
+          "coefficient": -0.11958734637641023,
+          "contribution": -0.07531175361924218
+        }
+      ],
+      "out_of_vocabulary": {
+        "sitting": 1,
+        "vehicle": 1,
+        "cradle": 1,
+        "lost": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0895",
+      "text": "This product is very High quality Chinese CRAP!!!!!!",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.17290052053602528,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.4276228537406017,
+      "top_positive": [
+        {
+          "term": "very",
+          "tfidf": 0.2524787989563513,
+          "coefficient": 1.1135646736229123,
+          "contribution": 0.28115147135653423
+        },
+        {
+          "term": "product",
+          "tfidf": 0.29600162463085444,
+          "coefficient": 0.528596334845396,
+          "contribution": 0.15646537388815235
+        },
+        {
+          "term": "high",
+          "tfidf": 0.49947236318441746,
+          "coefficient": 0.28091655556507183,
+          "contribution": 0.14031005586571316
+        },
+        {
+          "term": "quality",
+          "tfidf": 0.29964128459074213,
+          "coefficient": 0.4454939116256021,
+          "contribution": 0.13348836795684996
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "crap",
+          "tfidf": 0.4774881555063644,
+          "coefficient": -0.3681488041120258,
+          "contribution": -0.17578669342732506
+        },
+        {
+          "term": "chinese",
+          "tfidf": 0.5304573636291295,
+          "coefficient": -0.20360867678487993,
+          "contribution": -0.10800572189932296
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0236",
+      "text": "One of my favorite purchases ever.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.474518676549878,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.21979634334530157,
+      "top_positive": [
+        {
+          "term": "one",
+          "tfidf": 0.6481382011639373,
+          "coefficient": 0.42737668191270617,
+          "contribution": 0.27699915383431356
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "ever",
+          "tfidf": 0.7615227325510221,
+          "coefficient": -0.6523711977913014,
+          "contribution": -0.49679549717961513
+        }
+      ],
+      "out_of_vocabulary": {
+        "favorite": 1,
+        "purchases": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0097",
+      "text": "If you plan to use this in a car forget about it.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.17104395601221922,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.42576628921679566,
+      "top_positive": [
+        {
+          "term": "car",
+          "tfidf": 0.42376546613689503,
+          "coefficient": 0.6961597142605647,
+          "contribution": 0.2950084458193558
+        },
+        {
+          "term": "plan",
+          "tfidf": 0.5888334216063664,
+          "coefficient": 0.19353377259116647,
+          "contribution": 0.11395915351124497
+        },
+        {
+          "term": "use",
+          "tfidf": 0.3563330365100299,
+          "coefficient": 0.295503290094468,
+          "contribution": 0.10529758465806603
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "forget",
+          "tfidf": 0.5888334216063664,
+          "coefficient": -0.1502952983382666,
+          "contribution": -0.08849889477187116
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0153",
+      "text": "I had absolutely no problem with this headset linking to my 8530 Blackberry Curve!",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.034495433013171456,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.22022690019140492,
+      "top_positive": [
+        {
+          "term": "headset",
+          "tfidf": 0.3176441087833457,
+          "coefficient": 0.8190484012869915,
+          "contribution": 0.2601658994772305
+        },
+        {
+          "term": "absolutely",
+          "tfidf": 0.5159730144388875,
+          "coefficient": 0.3263437947924588,
+          "contribution": 0.1683845915424907
+        },
+        {
+          "term": "blackberry",
+          "tfidf": 0.5479816404615958,
+          "coefficient": 0.1263608714134134,
+          "contribution": 0.06924343760727904
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "problem",
+          "tfidf": 0.43854342524866424,
+          "coefficient": -0.3202436451768341,
+          "contribution": -0.1404407450699667
+        },
+        {
+          "term": "no",
+          "tfidf": 0.37452617320324766,
+          "coefficient": -0.36613271161482475,
+          "contribution": -0.13712628336562857
+        }
+      ],
+      "out_of_vocabulary": {
+        "linking": 1,
+        "8530": 1,
+        "curve": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0665",
+      "text": "Does everything it should and more.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.04627988145215453,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.2084424517524219,
+      "top_positive": [
+        {
+          "term": "everything",
+          "tfidf": 0.7386475282931978,
+          "coefficient": 0.46108232823673434,
+          "contribution": 0.34057732209173674
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "more",
+          "tfidf": 0.6740918549770123,
+          "coefficient": -0.19601908755272066,
+          "contribution": -0.13213487033931484
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0385",
+      "text": "Magical Help.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.25472233320457643,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.0,
+      "top_positive": [],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "magical": 1,
+        "help": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0052",
+      "text": "good protection and does not make phone too bulky.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.5041812188275152,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.24945888562293883,
+      "top_positive": [
+        {
+          "term": "good",
+          "tfidf": 0.31919668214217506,
+          "coefficient": 2.349042804550271,
+          "contribution": 0.7498066694223964
+        },
+        {
+          "term": "phone",
+          "tfidf": 0.2608822344734215,
+          "coefficient": 0.32719600840156293,
+          "contribution": 0.08535962578258413
+        },
+        {
+          "term": "protection",
+          "tfidf": 0.5865111006741798,
+          "coefficient": 0.06762834951218646,
+          "contribution": 0.03966477770917061
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "not",
+          "tfidf": 0.24969742081457255,
+          "coefficient": -3.229990147075313,
+          "contribution": -0.8065202089811876
+        },
+        {
+          "term": "too",
+          "tfidf": 0.4308563432222128,
+          "coefficient": -0.38613364653573246,
+          "contribution": -0.16636813094144415
+        },
+        {
+          "term": "make",
+          "tfidf": 0.48792691683824646,
+          "coefficient": -0.3102956885337187,
+          "contribution": -0.1514016186144582
+        }
+      ],
+      "out_of_vocabulary": {
+        "bulky": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0644",
+      "text": "They do not last forever, but is not overly expensive to replace.Easy to operate and the sound is much better than others I have tried.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.7806165979140522,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.5258942647094759,
+      "top_positive": [
+        {
+          "term": "easy",
+          "tfidf": 0.25657289880069295,
+          "coefficient": 1.4757404122960418,
+          "contribution": 0.37863499546012525
+        },
+        {
+          "term": "sound",
+          "tfidf": 0.21876662305578892,
+          "coefficient": 0.7005989947408874,
+          "contribution": 0.15326767619574436
+        },
+        {
+          "term": "better",
+          "tfidf": 0.25657289880069295,
+          "coefficient": 0.5834123171805913,
+          "contribution": 0.14968778941505362
+        },
+        {
+          "term": "tried",
+          "tfidf": 0.31378783470914257,
+          "coefficient": 0.1583243349749033,
+          "contribution": 0.04968025025353988
+        },
+        {
+          "term": "others",
+          "tfidf": 0.3403912648961449,
+          "coefficient": 0.09770197615357654,
+          "contribution": 0.033256899245768905
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "not",
+          "tfidf": 0.28983192582264145,
+          "coefficient": -3.229990147075313,
+          "contribution": -0.9361542647149949
+        },
+        {
+          "term": "last",
+          "tfidf": 0.3042926594828201,
+          "coefficient": -0.46174104789740017,
+          "contribution": -0.14050441145708412
+        },
+        {
+          "term": "forever",
+          "tfidf": 0.3403912648961449,
+          "coefficient": -0.24342123333536714,
+          "contribution": -0.08285846151760526
+        },
+        {
+          "term": "replace",
+          "tfidf": 0.3254089899779448,
+          "coefficient": -0.18790211284070127,
+          "contribution": -0.06114503675421441
+        },
+        {
+          "term": "operate",
+          "tfidf": 0.36150759539126964,
+          "coefficient": -0.10027681248321356,
+          "contribution": -0.03625082935430778
+        }
+      ],
+      "out_of_vocabulary": {
+        "overly": 1,
+        "expensive": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0585",
+      "text": "Better than expected.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.11840990743103388,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.13631242577354255,
+      "top_positive": [
+        {
+          "term": "better",
+          "tfidf": 0.6191551682594748,
+          "coefficient": 0.5834123171805913,
+          "contribution": 0.36122275140859905
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "expected",
+          "tfidf": 0.7852686658829456,
+          "coefficient": -0.2864119446077354,
+          "contribution": -0.2249103256350565
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0475",
+      "text": "The delivery was on time.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.5712154558765967,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.31649312267202023,
+      "top_positive": [],
+      "top_negative": [
+        {
+          "term": "time",
+          "tfidf": 1.0,
+          "coefficient": -0.31649312267202023,
+          "contribution": -0.31649312267202023
+        }
+      ],
+      "out_of_vocabulary": {
+        "delivery": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0782",
+      "text": "I bought these hoping I could make my Bluetooth headset fit better but these things made it impossible to wear.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.41059957518390305,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.6653219083884795,
+      "top_positive": [
+        {
+          "term": "bluetooth",
+          "tfidf": 0.2797178721459679,
+          "coefficient": 0.8075888721966836,
+          "contribution": 0.22589704089961835
+        },
+        {
+          "term": "headset",
+          "tfidf": 0.2284555211278337,
+          "coefficient": 0.8190484012869915,
+          "contribution": 0.1871161293449387
+        },
+        {
+          "term": "better",
+          "tfidf": 0.2797178721459679,
+          "coefficient": 0.5834123171805913,
+          "contribution": 0.16319085194550348
+        },
+        {
+          "term": "made",
+          "tfidf": 0.29238735064062527,
+          "coefficient": 0.3909272721821292,
+          "contribution": 0.11430218940649936
+        },
+        {
+          "term": "wear",
+          "tfidf": 0.3317423454232031,
+          "coefficient": 0.2979738011181588,
+          "contribution": 0.09885052765760505
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "hoping",
+          "tfidf": 0.39411853636966565,
+          "coefficient": -0.285927241298905,
+          "contribution": -0.11268922584894066
+        },
+        {
+          "term": "make",
+          "tfidf": 0.30872114925931826,
+          "coefficient": -0.3102956885337187,
+          "contribution": -0.0957948415743411
+        }
+      ],
+      "out_of_vocabulary": {
+        "impossible": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0900",
+      "text": "The pairing of the two devices was so easy it barely took a couple minutes before I started making calls with the voice dialing feature.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.16425123055689583,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.09047110264768062,
+      "top_positive": [
+        {
+          "term": "easy",
+          "tfidf": 0.215077104353954,
+          "coefficient": 1.4757404122960418,
+          "contribution": 0.3173979746547429
+        },
+        {
+          "term": "so",
+          "tfidf": 0.183385275826353,
+          "coefficient": 1.0497887864021944,
+          "contribution": 0.1925158061537788
+        },
+        {
+          "term": "pairing",
+          "tfidf": 0.3030406063234029,
+          "coefficient": 0.22699208741634402,
+          "contribution": 0.06878781980126376
+        },
+        {
+          "term": "voice",
+          "tfidf": 0.25507909987238264,
+          "coefficient": 0.18342638765601094,
+          "contribution": 0.04678823785613799
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "calls",
+          "tfidf": 0.23737793486742045,
+          "coefficient": -0.5185133548882054,
+          "contribution": -0.12308362938454008
+        },
+        {
+          "term": "started",
+          "tfidf": 0.2853394413184407,
+          "coefficient": -0.25562215621009876,
+          "contribution": -0.07293908324160475
+        },
+        {
+          "term": "feature",
+          "tfidf": 0.26303861080497426,
+          "coefficient": -0.23389402261702064,
+          "contribution": -0.061523158784768335
+        },
+        {
+          "term": "two",
+          "tfidf": 0.22481875842632457,
+          "coefficient": -0.26758569247038133,
+          "contribution": -0.060158283153839434
+        },
+        {
+          "term": "making",
+          "tfidf": 0.3030406063234029,
+          "coefficient": -0.19783436226771328,
+          "contribution": -0.059951845093211574
+        }
+      ],
+      "out_of_vocabulary": {
+        "devices": 1,
+        "dialing": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0455",
+      "text": "I've also had problems with the phone reading the memory card in which I always turn it on and then off again.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.10553288507927233,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.36025521828384877,
+      "top_positive": [
+        {
+          "term": "again",
+          "tfidf": 0.3648946529451941,
+          "coefficient": 0.6218761731578222,
+          "contribution": 0.22691929037930894
+        },
+        {
+          "term": "problems",
+          "tfidf": 0.35837217354248624,
+          "coefficient": 0.31030824996929807,
+          "contribution": 0.11120584200966249
+        },
+        {
+          "term": "reading",
+          "tfidf": 0.47503530796588844,
+          "coefficient": 0.17335733509382692,
+          "contribution": 0.08235085506444179
+        },
+        {
+          "term": "phone",
+          "tfidf": 0.198955129311962,
+          "coefficient": 0.32719600840156293,
+          "contribution": 0.06509732416189075
+        },
+        {
+          "term": "always",
+          "tfidf": 0.4123296511534557,
+          "coefficient": 0.1423312984619862,
+          "contribution": 0.058687414643049156
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "off",
+          "tfidf": 0.3648946529451941,
+          "coefficient": -0.3666859292661747,
+          "contribution": -0.1338017348994668
+        },
+        {
+          "term": "turn",
+          "tfidf": 0.4123296511534557,
+          "coefficient": -0.12175639790783155,
+          "contribution": -0.050203773075037525
+        }
+      ],
+      "out_of_vocabulary": {
+        "memory": 1,
+        "card": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0430",
+      "text": "My Sanyo has survived dozens of drops on blacktop without ill effect.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.27015833797478656,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.015436004770210121,
+      "top_positive": [
+        {
+          "term": "without",
+          "tfidf": 0.5342149113275514,
+          "coefficient": 0.3647562918665305,
+          "contribution": 0.19485825011564506
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "drops",
+          "tfidf": 0.5795064985923398,
+          "coefficient": -0.189415083131814,
+          "contribution": -0.1097672716062945
+        },
+        {
+          "term": "effect",
+          "tfidf": 0.6154564538653754,
+          "coefficient": -0.16333728023843241,
+          "contribution": -0.10052698327956067
+        }
+      ],
+      "out_of_vocabulary": {
+        "sanyo": 1,
+        "survived": 1,
+        "dozens": 1,
+        "blacktop": 1,
+        "ill": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0699",
+      "text": "Because both ears are occupied, background is not distracting at all.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.812615816984043,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.5578934837794665,
+      "top_positive": [
+        {
+          "term": "both",
+          "tfidf": 0.5297219933841365,
+          "coefficient": 0.287493700221545,
+          "contribution": 0.1522917359667382
+        },
+        {
+          "term": "all",
+          "tfidf": 0.3561225879435072,
+          "coefficient": 0.3289031176811227,
+          "contribution": 0.11712982945128932
+        },
+        {
+          "term": "because",
+          "tfidf": 0.43658378628413075,
+          "coefficient": 0.0441933398543559,
+          "contribution": 0.019294095642156072
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "not",
+          "tfidf": 0.23590366311566655,
+          "coefficient": -3.229990147075313,
+          "contribution": -0.7619665075225769
+        },
+        {
+          "term": "ears",
+          "tfidf": 0.5884856594378306,
+          "coefficient": -0.14383126582545902,
+          "contribution": -0.08464263731707317
+        }
+      ],
+      "out_of_vocabulary": {
+        "occupied": 1,
+        "background": 1,
+        "distracting": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0334",
+      "text": "It fits comfortably in either ear, the sound is clear and loud, and the charge lasts a couple of days.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.1968271177078766,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.05789521549669982,
+      "top_positive": [
+        {
+          "term": "clear",
+          "tfidf": 0.28238406227847285,
+          "coefficient": 0.7471011186489972,
+          "contribution": 0.21096944881689517
+        },
+        {
+          "term": "fits",
+          "tfidf": 0.28850095608187115,
+          "coefficient": 0.6034857233653779,
+          "contribution": 0.1741062081726711
+        },
+        {
+          "term": "sound",
+          "tfidf": 0.21815456090654178,
+          "coefficient": 0.7005989947408874,
+          "contribution": 0.15283886606926286
+        },
+        {
+          "term": "comfortably",
+          "tfidf": 0.3394389230522789,
+          "coefficient": 0.3136093292427962,
+          "contribution": 0.10645121297732231
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "days",
+          "tfidf": 0.29543571832120574,
+          "coefficient": -0.6370797635799468,
+          "contribution": -0.1882161175811455
+        },
+        {
+          "term": "charge",
+          "tfidf": 0.27196251619795686,
+          "coefficient": -0.43642258973295356,
+          "contribution": -0.11869058562940267
+        },
+        {
+          "term": "either",
+          "tfidf": 0.3244985653299424,
+          "coefficient": -0.3640039526575128,
+          "contribution": -0.11811876041179119
+        },
+        {
+          "term": "lasts",
+          "tfidf": 0.3604961745780137,
+          "coefficient": -0.1563904425129316,
+          "contribution": -0.056378156266474605
+        },
+        {
+          "term": "couple",
+          "tfidf": 0.3604961745780137,
+          "coefficient": -0.1328563442861976,
+          "contribution": -0.047894203883593785
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0563",
+      "text": "All in all, I'm quite satisfied with this purchase.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.01539158712261074,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.2393307460819657,
+      "top_positive": [
+        {
+          "term": "all",
+          "tfidf": 0.6296415765556175,
+          "coefficient": 0.3289031176811227,
+          "contribution": 0.20709107755079986
+        },
+        {
+          "term": "satisfied",
+          "tfidf": 0.4898473306421916,
+          "coefficient": 0.31796661464046766,
+          "contribution": 0.15575509741496749
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "quite",
+          "tfidf": 0.4515630953901354,
+          "coefficient": -0.21913327009254688,
+          "contribution": -0.09895249774595305
+        },
+        {
+          "term": "purchase",
+          "tfidf": 0.39961462512895507,
+          "coefficient": -0.06146654700118189,
+          "contribution": -0.0245629311378486
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0959",
+      "text": "I really like this product over the Motorola because it is allot clearer on the ear piece and the mic.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.38165398367573333,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": -0.12693165047115687,
+      "top_positive": [
+        {
+          "term": "really",
+          "tfidf": 0.3022979242823288,
+          "coefficient": 0.48717013802579523,
+          "contribution": 0.14727052149753353
+        },
+        {
+          "term": "product",
+          "tfidf": 0.25509859115089184,
+          "coefficient": 0.528596334845396,
+          "contribution": 0.1348441803065856
+        },
+        {
+          "term": "like",
+          "tfidf": 0.3022979242823288,
+          "coefficient": 0.3936952256600184,
+          "contribution": 0.1190132495168866
+        },
+        {
+          "term": "because",
+          "tfidf": 0.33915339336179984,
+          "coefficient": 0.0441933398543559,
+          "contribution": 0.014988321175596071
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "piece",
+          "tfidf": 0.34488383410943213,
+          "coefficient": -0.9546741486732494,
+          "contribution": -0.32925168071958827
+        },
+        {
+          "term": "over",
+          "tfidf": 0.3746509066467341,
+          "coefficient": -0.26265313977539867,
+          "contribution": -0.09840323695046449
+        },
+        {
+          "term": "ear",
+          "tfidf": 0.29923418477609787,
+          "coefficient": -0.15975951504037364,
+          "contribution": -0.04780550824333095
+        },
+        {
+          "term": "motorola",
+          "tfidf": 0.34488383410943213,
+          "coefficient": -0.11053897879617405,
+          "contribution": -0.03812310682576573
+        },
+        {
+          "term": "mic",
+          "tfidf": 0.4115063757262052,
+          "coefficient": -0.07160129700691027,
+          "contribution": -0.02946439022860923
+        }
+      ],
+      "out_of_vocabulary": {
+        "allot": 1,
+        "clearer": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0324",
+      "text": "I was able to do voice dialing in the car with no problem.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.21151373593448836,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.04320859727008804,
+      "top_positive": [
+        {
+          "term": "car",
+          "tfidf": 0.40101804913980976,
+          "coefficient": 0.6961597142605647,
+          "contribution": 0.27917261050249903
+        },
+        {
+          "term": "voice",
+          "tfidf": 0.4690345767817849,
+          "coefficient": 0.18342638765601094,
+          "contribution": 0.0860333181048487
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "problem",
+          "tfidf": 0.44594100302476475,
+          "coefficient": -0.3202436451768341,
+          "contribution": -0.14280977234246428
+        },
+        {
+          "term": "no",
+          "tfidf": 0.38084387479433945,
+          "coefficient": -0.36613271161482475,
+          "contribution": -0.13943940058034832
+        },
+        {
+          "term": "able",
+          "tfidf": 0.5246767146540177,
+          "coefficient": -0.07575742796334659,
+          "contribution": -0.03974815841444709
+        }
+      ],
+      "out_of_vocabulary": {
+        "dialing": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0528",
+      "text": "The noise shield is incrediable.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.25472233320457643,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.0,
+      "top_positive": [],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "noise": 1,
+        "shield": 1,
+        "incrediable": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0669",
+      "text": "Much less than the jawbone I was going to replace it with.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.2507647275343185,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.003957605670257963,
+      "top_positive": [
+        {
+          "term": "jawbone",
+          "tfidf": 0.46843959753605313,
+          "coefficient": 0.3628344940098727,
+          "contribution": 0.16996604434618226
+        },
+        {
+          "term": "less",
+          "tfidf": 0.4974994659248396,
+          "coefficient": 0.050176935478199625,
+          "contribution": 0.024962998602149452
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "replace",
+          "tfidf": 0.44782129278902194,
+          "coefficient": -0.18790211284070127,
+          "contribution": -0.08414656709011152
+        },
+        {
+          "term": "going",
+          "tfidf": 0.43182849315392363,
+          "coefficient": -0.1405896962584498,
+          "contribution": -0.060710636688254195
+        },
+        {
+          "term": "much",
+          "tfidf": 0.3821503200181059,
+          "coefficient": -0.12067040398533016,
+          "contribution": -0.04611423349970804
+        }
+      ],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0444",
+      "text": "Restored my phone to like new performance.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.00567986196865658,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.24904247123591988,
+      "top_positive": [
+        {
+          "term": "new",
+          "tfidf": 0.49185377322715895,
+          "coefficient": 0.4274813423538477,
+          "contribution": 0.21025831122095093
+        },
+        {
+          "term": "like",
+          "tfidf": 0.47020743219917377,
+          "coefficient": 0.3936952256600184,
+          "contribution": 0.1851184211266715
+        },
+        {
+          "term": "phone",
+          "tfidf": 0.2978159969377688,
+          "coefficient": 0.32719600840156293,
+          "contribution": 0.09744420543617004
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "performance",
+          "tfidf": 0.6695449711817936,
+          "coefficient": -0.3640957322367557,
+          "contribution": -0.2437784665478726
+        }
+      ],
+      "out_of_vocabulary": {
+        "restored": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0008",
+      "text": "If you are Razr owner...you must have this!",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.03666473463970421,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.21805759856487222,
+      "top_positive": [
+        {
+          "term": "razr",
+          "tfidf": 1.0,
+          "coefficient": 0.21805759856487222,
+          "contribution": 0.21805759856487222
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "owner": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0441",
+      "text": "Very Displeased.",
+      "actual": "negative",
+      "predicted": "positive",
+      "decision_score": 0.8588423404183358,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 1.1135646736229123,
+      "top_positive": [
+        {
+          "term": "very",
+          "tfidf": 1.0,
+          "coefficient": 1.1135646736229123,
+          "contribution": 1.1135646736229123
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "displeased": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0516",
+      "text": "Mobile Phone Tools are a must have.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.08305218806785686,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.1716701451367196,
+      "top_positive": [
+        {
+          "term": "phone",
+          "tfidf": 0.43457091513012364,
+          "coefficient": 0.32719600840156293,
+          "contribution": 0.14218986879799084
+        },
+        {
+          "term": "mobile",
+          "tfidf": 0.9006376184253947,
+          "coefficient": 0.032732672648373054,
+          "contribution": 0.029480276338728763
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {
+        "tools": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0700",
+      "text": "Comfortable fit - you need your headset to be comfortable for at least an hour at a time, if not for an entire day.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.05107029625871193,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.2036520369458644,
+      "top_positive": [
+        {
+          "term": "comfortable",
+          "tfidf": 0.5399923451371984,
+          "coefficient": 0.8365260057418991,
+          "contribution": 0.45171763960882155
+        },
+        {
+          "term": "headset",
+          "tfidf": 0.2142910227990785,
+          "coefficient": 0.8190484012869915,
+          "contribution": 0.1755147196337395
+        },
+        {
+          "term": "need",
+          "tfidf": 0.3111739482396876,
+          "coefficient": 0.3176617414560839,
+          "contribution": 0.09884805829358446
+        },
+        {
+          "term": "hour",
+          "tfidf": 0.36968274544555024,
+          "coefficient": 0.17448317607414665,
+          "contribution": 0.06450341956514988
+        },
+        {
+          "term": "fit",
+          "tfidf": 0.30296434512657006,
+          "coefficient": 0.0606744001263363,
+          "contribution": 0.018382179900222957
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "not",
+          "tfidf": 0.1481930994284065,
+          "coefficient": -3.229990147075313,
+          "contribution": -0.47866225101830523
+        },
+        {
+          "term": "time",
+          "tfidf": 0.2396106637177932,
+          "coefficient": -0.31649312267202023,
+          "contribution": -0.07583512718555971
+        },
+        {
+          "term": "least",
+          "tfidf": 0.36968274544555024,
+          "coefficient": -0.11603346722031745,
+          "contribution": -0.042895570725573214
+        },
+        {
+          "term": "day",
+          "tfidf": 0.3480888892425449,
+          "coefficient": -0.02275577121537028,
+          "contribution": -0.007921031126215717
+        }
+      ],
+      "out_of_vocabulary": {
+        "entire": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0196",
+      "text": "Light weight, I hardly notice it is there.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.20150523484983351,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.053217098354742934,
+      "top_positive": [
+        {
+          "term": "light",
+          "tfidf": 0.6439688326066006,
+          "coefficient": 0.22741560807818678,
+          "contribution": 0.14644856365063016
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "notice",
+          "tfidf": 0.7650517254612866,
+          "coefficient": -0.12186295670357906,
+          "contribution": -0.09323146529588723
+        }
+      ],
+      "out_of_vocabulary": {
+        "weight": 1,
+        "hardly": 1
+      }
+    },
+    {
+      "doc_id": "amazon-0778",
+      "text": "WORTHWHILE.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.07707753199447662,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.17764480121009982,
+      "top_positive": [
+        {
+          "term": "worthwhile",
+          "tfidf": 1.0,
+          "coefficient": 0.17764480121009982,
+          "contribution": 0.17764480121009982
+        }
+      ],
+      "top_negative": [],
+      "out_of_vocabulary": {}
+    },
+    {
+      "doc_id": "amazon-0896",
+      "text": "It was quite comfortable in the ear.",
+      "actual": "positive",
+      "predicted": "negative",
+      "decision_score": -0.01330938099944945,
+      "intercept": -0.25472233320457643,
+      "sum_word_contributions": 0.24141295220512698,
+      "top_positive": [
+        {
+          "term": "comfortable",
+          "tfidf": 0.5576508468831209,
+          "coefficient": 0.8365260057418991,
+          "contribution": 0.4664894355417245
+        }
+      ],
+      "top_negative": [
+        {
+          "term": "quite",
+          "tfidf": 0.6627543930773231,
+          "coefficient": -0.21913327009254688,
+          "contribution": -0.14523153742323502
+        },
+        {
+          "term": "ear",
+          "tfidf": 0.4997820999468138,
+          "coefficient": -0.15975951504037364,
+          "contribution": -0.07984494591336251
+        }
+      ],
+      "out_of_vocabulary": {}
+    }
+  ],
+  "token_overlap_sensitivity": {
+    "rule": "Remove test rows whose token Counter matches a training row. Reuse the original predictions.",
+    "excluded_test_to_train_ids": {
+      "amazon-0820": [
+        "amazon-0217"
+      ],
+      "amazon-0919": [
+        "amazon-0858"
+      ]
+    },
+    "remaining_test_size": 189,
+    "runs": {
+      "raw": {
+        "accuracy": 0.7513227513227513,
+        "macro_f1": 0.7457423362051694,
+        "confusion_matrix": [
+          [
+            85,
+            11
+          ],
+          [
+            36,
+            57
+          ]
+        ],
+        "incorrect": 47
+      },
+      "log": {
+        "accuracy": 0.7513227513227513,
+        "macro_f1": 0.7465258952775004,
+        "confusion_matrix": [
+          [
+            84,
+            12
+          ],
+          [
+            35,
+            58
+          ]
+        ],
+        "incorrect": 47
+      },
+      "double": {
+        "accuracy": 0.7513227513227513,
+        "macro_f1": 0.7465258952775004,
+        "confusion_matrix": [
+          [
+            84,
+            12
+          ],
+          [
+            35,
+            58
+          ]
+        ],
+        "incorrect": 47
+      }
+    }
+  }
+}
