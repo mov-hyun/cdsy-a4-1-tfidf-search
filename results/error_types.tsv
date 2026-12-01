@@ -1,0 +1,48 @@
+doc_id	error_type	evidence_ko
+amazon-0813	단어 기여 상쇄·부족	배터리가 오래간다는 칭찬이다. long과 life의 양의 기여보다 charge·quite·battery의 음의 기여와 절편을 합한 크기가 컸다.
+amazon-0125	단어 결합·관용 표현	gets the job done은 제 역할을 한다는 뜻이다. gets·job·done 모두 양의 기여였지만 합이 음의 절편을 넘지 못했다.
+amazon-0303	모든 토큰 미등록	전처리된 someone·shouldve·invented·sooner 네 단어가 모두 훈련 어휘 밖이어서 점수가 절편과 같았다.
+amazon-0420	단어 결합·관용 표현	breaks really easy에서 easy는 잘 부서진다는 뜻의 일부다. easy의 양의 기여가 breaks의 음의 기여보다 컸다.
+amazon-0575	부정의 적용 범위	no trouble은 문제가 없다는 칭찬이지만 no와 trouble은 각각 음의 기여를 냈다.
+amazon-0734	비교·정도 표현	less expensive than others는 가격상의 장점이다. expensive가 훈련 어휘에 없고 less의 양의 기여는 작았다.
+amazon-0257	핵심 단어 미등록	약하고 불안하다는 평가에서 thin과 scary가 훈련 어휘에 없었다. so의 양의 기여가 flimsy의 음의 기여보다 컸다.
+amazon-0797	핵심 단어 미등록	별 다섯 개의 five와 덧붙인 plus가 훈련 어휘에 없었다. 남은 star는 음의 기여를 냈다.
+amazon-0668	대조절	사진은 좋아 보이지만 실제로는 실망했다는 내용이다. 앞절의 good이 뒷절의 disappointment보다 절댓값이 큰 기여를 냈다.
+amazon-0024	부정의 적용 범위	three days without charging은 충전 없이 오래 썼다는 칭찬이다. without의 양의 기여보다 days·three·charging 등의 음의 기여가 컸다.
+amazon-0526	핵심 단어 미등록	부정 평가를 담은 ugly가 훈련 어휘에 없고, 유일하게 반영된 really는 양의 기여를 냈다.
+amazon-0974	핵심 단어 미등록	평가어 lousy가 훈련 어휘에 없고, 유일하게 반영된 product는 양의 기여를 냈다.
+amazon-0318	부정의 적용 범위	not allow는 운전 중 휴대전화 사용 제한을 가리킨다. 제품을 추천하는 must have는 불용어 제거로 사라졌고 not은 음의 기여를 냈다.
+amazon-0207	핵심 단어 미등록	reasonably good7에서 원문에 숫자가 붙은 good7은 훈련 어휘에 없었다. reasonably의 양의 기여는 작았다.
+amazon-0391	단어 기여 상쇄·부족	정확히 원하던 것이라는 뜻이다. 남은 exactly·wanted의 기여는 모두 양수였지만 합이 음의 절편을 넘지 못했다.
+amazon-0427	단어 기여 상쇄·부족	perfectly와 like는 양의 기여를 냈지만 work와 thing의 음의 기여 및 절편을 합친 뒤 점수가 음수였다.
+amazon-0365	원 라벨 재검토 후보	원 라벨은 긍정이다. 문면의 not as good as는 비교 대상보다 못하다는 뜻이며 모델은 부정으로 예측했다.
+amazon-0350	핵심 단어 미등록	lost signal에서 고장을 나타내는 lost가 훈련 어휘에 없었다. headset의 양의 기여가 signal의 음의 기여보다 컸다.
+amazon-0895	단어 기여 상쇄·부족	원문은 CRAP으로 비난한다. very·product·high·quality의 양의 기여가 crap 등의 음의 기여를 합친 뒤에도 남았다.
+amazon-0236	핵심 단어 미등록	애정을 드러내는 favorite와 purchases가 훈련 어휘에 없었다. 남은 ever의 음의 기여가 one의 양의 기여보다 컸다.
+amazon-0097	단어 결합·관용 표현	forget about it은 구매를 만류하는 표현이다. forget의 음의 기여보다 car·plan·use의 양의 기여가 컸다.
+amazon-0153	부정의 적용 범위	no problem with … linking은 연결에 문제가 없다는 뜻이지만 no와 problem 모두 음의 기여를 냈다.
+amazon-0665	단어 결합·관용 표현	everything it should and more는 기대 이상의 기능을 뜻한다. 전처리 후 everything과 more가 남았고 more의 기여는 음수였다.
+amazon-0385	모든 토큰 미등록	magical·help 두 단어 모두 훈련 어휘 밖이어서 점수가 절편과 같았다.
+amazon-0052	부정의 적용 범위	does not make … too bulky에서 not은 단점을 부정한다. bulky는 훈련 어휘에 없고 not은 큰 음의 기여를 냈다.
+amazon-0644	대조절	오래가지는 않지만 교체 비용은 낮고 사용성과 소리는 좋다고 덧붙였다. 두 절에 나온 not의 합산 기여가 음수였다.
+amazon-0585	비교·정도 표현	better than expected는 기대보다 좋다는 뜻이다. better는 양의 기여, expected와 절편은 음의 값을 보였다.
+amazon-0475	핵심 단어 미등록	정시 배송을 뜻하는 delivery was on time에서 delivery가 훈련 어휘에 없고 on은 불용어다. 남은 time은 음의 기여를 냈다.
+amazon-0782	대조절	앞절의 better는 구매 당시의 기대이고, but 이후의 착용 불가가 실제 평가다. better는 양의 기여를 냈고 impossible은 훈련 어휘에 없었다.
+amazon-0900	단어 기여 상쇄·부족	페어링이 쉽고 빨랐다는 칭찬이다. easy·so의 양의 기여에 calls·started·feature 등 여러 음의 기여와 음의 절편이 더해졌다.
+amazon-0455	단어 기여 상쇄·부족	메모리 카드 읽기 문제를 설명하지만 problems·again의 기여가 양수였고 memory·card는 훈련 어휘에 없었다.
+amazon-0430	부정의 적용 범위	without ill effect는 떨어뜨려도 이상이 없었다는 뜻이다. ill·survived는 훈련 어휘에 없고 drops와 effect의 기여는 음수였다.
+amazon-0699	부정의 적용 범위	not distracting은 방해되지 않는다는 칭찬이다. distracting이 훈련 어휘에 없고 not은 큰 음의 기여를 냈다.
+amazon-0334	단어 기여 상쇄·부족	착용감·음질·충전 지속 시간을 칭찬한다. clear·fits·sound는 양의 기여를 냈지만 days·charge 등의 음의 기여와 절편이 함께 반영됐다.
+amazon-0563	단어 기여 상쇄·부족	satisfied는 훈련 문서 두 개에 등장했고 양의 기여를 냈다. quite·purchase와 절편을 합친 점수는 0보다 조금 작았다.
+amazon-0959	핵심 단어 미등록	더 선명하다는 비교의 핵심인 clearer가 훈련 어휘에 없었다. piece·over 등의 기여는 음수였다.
+amazon-0324	부정의 적용 범위	with no problem은 음성 다이얼링이 잘됐다는 뜻이다. no와 problem은 각각 음의 기여를 냈다.
+amazon-0528	모든 토큰 미등록	noise·shield·incrediable가 모두 훈련 어휘 밖이었다. 원문의 철자를 포함해 세 단어 모두 점수에 기여하지 않았다.
+amazon-0669	비교·정도 표현	much less than은 무엇이 얼마나 적은지 문장만으로 특정하기 어렵다. 훈련 문서 한 건에 등장한 less의 기여는 작았다.
+amazon-0444	핵심 단어 미등록	성능을 새것처럼 되살렸다는 restored가 훈련 어휘에 없었다. new와 like는 양의 기여, performance는 음의 기여를 냈다.
+amazon-0008	단어 결합·관용 표현	must have는 꼭 사야 한다는 추천 표현인데 두 단어 모두 불용어다. owner도 훈련 어휘에 없어 razr만 점수에 반영됐다.
+amazon-0441	핵심 단어 미등록	부정 평가어 displeased가 훈련 어휘에 없고 very만 남아 큰 양의 기여를 냈다.
+amazon-0516	단어 결합·관용 표현	a must have라는 추천 표현 전체가 불용어로 제거됐다. tools도 훈련 어휘에 없고 mobile·phone의 양의 기여는 작았다.
+amazon-0700	부정의 적용 범위	if not for an entire day의 not은 사용 시간에 붙는다. comfortable이 양의 기여를 냈지만 not의 음의 기여도 컸다.
+amazon-0196	핵심 단어 미등록	가볍고 거의 느껴지지 않는다는 평가의 weight·hardly가 훈련 어휘에 없고 light·notice만 점수에 반영됐다.
+amazon-0778	단어 기여 상쇄·부족	유일한 평가어 worthwhile은 훈련 문서 한 건에만 등장했다. 양의 기여가 음의 절편을 넘지 못했다.
+amazon-0896	단어 기여 상쇄·부족	comfortable은 양의 기여를 냈지만 quite·ear의 음의 기여와 절편을 합친 점수는 0보다 조금 작았다.

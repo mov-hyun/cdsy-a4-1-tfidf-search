@@ -27,6 +27,44 @@ TOLERANCE = 1e-6
 MODEL_PARAMS = {"solver": "liblinear", "C": 1.0, "max_iter": 1000, "random_state": SEED}
 
 
+def storage_summary(n_docs, n_terms, nonzero, dense_bytes):
+    """Estimate the NumPy buffers using SearchIndex's row, TF-IDF and BM25 layout."""
+    cells = n_docs * n_terms
+    mean_terms = nonzero / n_docs
+    row_bytes = np.dtype(np.intp).itemsize
+    weight_bytes = np.dtype(np.float64).itemsize
+    bytes_per_posting = row_bytes + 2 * weight_bytes
+    posting_bytes = nonzero * bytes_per_posting
+    scaled_docs = 1_000_000
+    scaled_dense = scaled_docs * n_terms * weight_bytes
+    scaled_postings = scaled_docs * mean_terms
+    scaled_posting_bytes = scaled_postings * bytes_per_posting
+    return [
+        "",
+        "[raw TF-IDF 희소도와 배열 크기]",
+        f"실측 행렬 = {n_docs:,}행 × {n_terms:,}열 = {cells:,}셀",
+        f"0이 아닌 값 = {nonzero:,}개 ({nonzero / cells:.6%}), "
+        f"0 = {cells - nonzero:,}개 ({(cells - nonzero) / cells:.6%})",
+        f"문서당 서로 다른 전처리 단어 수 = 평균 {mean_terms:.6f}개",
+        f"밀집 float64 데이터 실측(배치별 ndarray.nbytes 합) = {dense_bytes:,} B "
+        f"({dense_bytes / 2**20:.3f} MiB)",
+        f"역색인 항목당 배열 데이터 = 문서 행 번호 {row_bytes} B + TF-IDF {weight_bytes} B "
+        f"+ BM25 {weight_bytes} B = {bytes_per_posting} B",
+        f"역색인 배열 크기 추정 = {nonzero:,}개 × {bytes_per_posting} B = {posting_bytes:,} B "
+        f"({posting_bytes / 2**10:.3f} KiB)",
+        "",
+        f"[{scaled_docs:,}문서 추정]",
+        f"어휘 {n_terms:,}개와 위 문서당 평균 고유어 수, 배열 자료형이 유지된다고 가정함.",
+        f"밀집 배열 = {scaled_dense:,} B ({scaled_dense / 2**30:.3f} GiB)",
+        f"역색인 배열 = 약 {scaled_postings:,.0f}항목 × {bytes_per_posting} B "
+        f"≈ {scaled_posting_bytes / 2**20:.3f} MiB",
+        f"현재 SearchIndex는 밀집 배열과 역색인을 함께 보관함. 두 값의 합은 "
+        f"약 {(scaled_dense + scaled_posting_bytes) / 2**30:.3f} GiB.",
+        "이 계산에서는 원문, 어휘 사전, IDF 벡터, Python 객체와 ndarray 헤더, "
+        "구축 중의 빈도 행렬과 기타 임시 메모리를 제외함.",
+    ]
+
+
 def validate_vectors(texts):
     """Compare the entire corpus, independently fitting and aligning both vocabularies."""
     lines = [
@@ -40,6 +78,7 @@ def validate_vectors(texts):
         f"판정 기준 = 행렬 및 IDF의 최대 절대오차가 각각 {TOLERANCE:.0e} 이하",
     ]
     passed = True
+    nonzero, dense_bytes = 0, 0
     for mode in ("raw", "log"):
         ours = Tfidf(tf=mode).fit(texts)
         reference = TfidfVectorizer(
@@ -62,7 +101,11 @@ def validate_vectors(texts):
         for start in range(0, len(texts), 64):
             batch = texts[start : start + 64]
             expected = reference.transform(batch).toarray()
-            absolute_error = np.abs(ours.transform(batch)[:, order] - expected)
+            actual = ours.transform(batch)
+            if mode == "raw":
+                nonzero += np.count_nonzero(actual)
+                dense_bytes += actual.nbytes
+            absolute_error = np.abs(actual[:, order] - expected)
             max_error = float(np.maximum(max_error, absolute_error.max()))
             total_error += float(absolute_error.sum())
         mean_error = total_error / (len(texts) * len(terms))
@@ -77,6 +120,7 @@ def validate_vectors(texts):
             f"IDF 최대 절대오차 = {idf_error.max():.12e}",
             f"판정 = {'PASS' if ok else 'FAIL'}",
         ])
+    lines.extend(storage_summary(len(texts), len(terms), nonzero, dense_bytes))
     return "\n".join(lines) + "\n", passed
 
 

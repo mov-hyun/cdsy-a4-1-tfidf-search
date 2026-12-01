@@ -1,0 +1,664 @@
+{
+  "policy": {
+    "model": "모든 질의에 같은 951개 문서와 Raw TF-IDF 코사인 색인을 사용한다. 문맥어만 추가한다.",
+    "scope": "두 단어의 뜻이 실제로 섞이는 사례를 골랐다. 말뭉치 전체 성능의 표본 추정치는 아니다.",
+    "review": "Codex가 원문을 읽고 작성한 문장별 문맥 판정이다. 독립된 사람 평가자의 판정은 없다.",
+    "coverage": "각 표제어가 토큰으로 등장하는 모든 문서와 여섯 질의의 Top-5 합집합을 판정했다.",
+    "sense": "weight=기기의 가벼움, optical=물리적인 빛(발광·감지), hands_free=기기를 손에 들지 않고 사용, zero_cost=비용 없음.",
+    "intent": "sensor=광센서에 대한 설명, free_shipping=배송비 무료. weight와 hands_free는 해당 의미 자체가 요구사항이다.",
+    "scoring": "동일 의도 기준으로 전후를 비교한다. 분자는 해당 의미 또는 구체적 의도가 문장으로 확인되는 결과 수이고 분모는 항상 다섯 자리다.",
+    "edge_cases": "표제어가 없는 결과도 같은 기준으로 읽는다. 둘 이상의 뜻이 명확하면 모두 표시하고 각 지표에서 문서당 한 번만 센다. 뜻을 결정할 수 없으면 uncertain, 관련 근거가 없으면 none으로 두고 둘 다 분모에 포함한다."
+  },
+  "topk": 5,
+  "documents": 951,
+  "term_occurrences": {
+    "free": [
+      "amazon-0104",
+      "amazon-0259",
+      "amazon-0381",
+      "amazon-0639",
+      "amazon-0748"
+    ],
+    "light": [
+      "amazon-0112",
+      "amazon-0196",
+      "amazon-0363",
+      "amazon-0660",
+      "amazon-0703",
+      "amazon-0751",
+      "amazon-0854"
+    ]
+  },
+  "comparisons": [
+    {
+      "term": "light",
+      "context_query": "light weight",
+      "sense": "weight",
+      "intent": "weight",
+      "before": {
+        "query": "light",
+        "sense": {
+          "matches": 4,
+          "denominator": 5,
+          "precision_at_5": 0.8,
+          "relevant_ranks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "intent": {
+          "matches": 4,
+          "denominator": 5,
+          "precision_at_5": 0.8,
+          "relevant_ranks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "after": {
+        "query": "light weight",
+        "sense": {
+          "matches": 4,
+          "denominator": 5,
+          "precision_at_5": 0.8,
+          "relevant_ranks": [
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        "intent": {
+          "matches": 4,
+          "denominator": 5,
+          "precision_at_5": 0.8,
+          "relevant_ranks": [
+            1,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "term": "light",
+      "context_query": "light sensor",
+      "sense": "optical",
+      "intent": "sensor",
+      "before": {
+        "query": "light",
+        "sense": {
+          "matches": 1,
+          "denominator": 5,
+          "precision_at_5": 0.2,
+          "relevant_ranks": [
+            1
+          ]
+        },
+        "intent": {
+          "matches": 0,
+          "denominator": 5,
+          "precision_at_5": 0.0,
+          "relevant_ranks": []
+        }
+      },
+      "after": {
+        "query": "light sensor",
+        "sense": {
+          "matches": 2,
+          "denominator": 5,
+          "precision_at_5": 0.4,
+          "relevant_ranks": [
+            1,
+            2
+          ]
+        },
+        "intent": {
+          "matches": 1,
+          "denominator": 5,
+          "precision_at_5": 0.2,
+          "relevant_ranks": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "free",
+      "context_query": "hands free",
+      "sense": "hands_free",
+      "intent": "hands_free",
+      "before": {
+        "query": "free",
+        "sense": {
+          "matches": 3,
+          "denominator": 5,
+          "precision_at_5": 0.6,
+          "relevant_ranks": [
+            1,
+            2,
+            4
+          ]
+        },
+        "intent": {
+          "matches": 3,
+          "denominator": 5,
+          "precision_at_5": 0.6,
+          "relevant_ranks": [
+            1,
+            2,
+            4
+          ]
+        }
+      },
+      "after": {
+        "query": "hands free",
+        "sense": {
+          "matches": 3,
+          "denominator": 5,
+          "precision_at_5": 0.6,
+          "relevant_ranks": [
+            1,
+            2,
+            3
+          ]
+        },
+        "intent": {
+          "matches": 3,
+          "denominator": 5,
+          "precision_at_5": 0.6,
+          "relevant_ranks": [
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "free",
+      "context_query": "free shipping",
+      "sense": "zero_cost",
+      "intent": "free_shipping",
+      "before": {
+        "query": "free",
+        "sense": {
+          "matches": 2,
+          "denominator": 5,
+          "precision_at_5": 0.4,
+          "relevant_ranks": [
+            3,
+            5
+          ]
+        },
+        "intent": {
+          "matches": 1,
+          "denominator": 5,
+          "precision_at_5": 0.2,
+          "relevant_ranks": [
+            3
+          ]
+        }
+      },
+      "after": {
+        "query": "free shipping",
+        "sense": {
+          "matches": 1,
+          "denominator": 5,
+          "precision_at_5": 0.2,
+          "relevant_ranks": [
+            1
+          ]
+        },
+        "intent": {
+          "matches": 1,
+          "denominator": 5,
+          "precision_at_5": 0.2,
+          "relevant_ranks": [
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "rankings": {
+    "light": [
+      {
+        "rank": 1,
+        "doc_id": "amazon-0703",
+        "score": 0.4957491095233174,
+        "text": "* Comes with a strong light that you can use to light up your camera shots, and even flash SOS signals (seriously!",
+        "contains_term": true,
+        "senses": [
+          "optical"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "카메라 촬영 대상을 비추고 SOS 신호를 보낼 수 있는 광원을 설명한다. 광센서에 관한 언급은 없다."
+      },
+      {
+        "rank": 2,
+        "doc_id": "amazon-0660",
+        "score": 0.48132542159919733,
+        "text": "It felt too light and \"tinny.\".",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "손에 느껴지는 제품이 너무 가볍고 싸구려 같은 인상을 준다고 한다. 빛의 세기를 설명하지 않는다."
+      },
+      {
+        "rank": 3,
+        "doc_id": "amazon-0112",
+        "score": 0.44185904491822575,
+        "text": "This phone is slim and light and the display is beautiful.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "얇고 가벼운 휴대전화라고 평가한다. 화면이 아름답다는 말은 별도 평가다."
+      },
+      {
+        "rank": 4,
+        "doc_id": "amazon-0196",
+        "score": 0.42863432638377214,
+        "text": "Light weight, I hardly notice it is there.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "무게가 가벼워 제품이 있는지 거의 느끼지 못한다고 한다."
+      },
+      {
+        "rank": 5,
+        "doc_id": "amazon-0363",
+        "score": 0.4179151319555437,
+        "text": "It is light, easy to use, and has very clear reception and transmission.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "제품이 가볍다는 설명 뒤에 사용 편의성과 수신·송신 상태를 따로 평가한다."
+      }
+    ],
+    "light weight": [
+      {
+        "rank": 1,
+        "doc_id": "amazon-0196",
+        "score": 0.6827677489083055,
+        "text": "Light weight, I hardly notice it is there.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "무게가 가벼워 제품이 있는지 거의 느끼지 못한다고 한다."
+      },
+      {
+        "rank": 2,
+        "doc_id": "amazon-0703",
+        "score": 0.31122601493061997,
+        "text": "* Comes with a strong light that you can use to light up your camera shots, and even flash SOS signals (seriously!",
+        "contains_term": true,
+        "senses": [
+          "optical"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "카메라 촬영 대상을 비추고 SOS 신호를 보낼 수 있는 광원을 설명한다. 광센서에 관한 언급은 없다."
+      },
+      {
+        "rank": 3,
+        "doc_id": "amazon-0660",
+        "score": 0.3021709771564862,
+        "text": "It felt too light and \"tinny.\".",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "손에 느껴지는 제품이 너무 가볍고 싸구려 같은 인상을 준다고 한다. 빛의 세기를 설명하지 않는다."
+      },
+      {
+        "rank": 4,
+        "doc_id": "amazon-0112",
+        "score": 0.2773944058985366,
+        "text": "This phone is slim and light and the display is beautiful.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "얇고 가벼운 휴대전화라고 평가한다. 화면이 아름답다는 말은 별도 평가다."
+      },
+      {
+        "rank": 5,
+        "doc_id": "amazon-0363",
+        "score": 0.26236267216453857,
+        "text": "It is light, easy to use, and has very clear reception and transmission.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "제품이 가볍다는 설명 뒤에 사용 편의성과 수신·송신 상태를 따로 평가한다."
+      }
+    ],
+    "light sensor": [
+      {
+        "rank": 1,
+        "doc_id": "amazon-0854",
+        "score": 0.4942070443718071,
+        "text": "These products cover up the important light sensor above the ear outlet.",
+        "contains_term": true,
+        "senses": [
+          "optical"
+        ],
+        "intents": [
+          "sensor"
+        ],
+        "reason_ko": "제품이 귀 쪽에 있는 광센서를 가린다고 지적한다. 센서가 빛을 감지하는 맥락이다."
+      },
+      {
+        "rank": 2,
+        "doc_id": "amazon-0703",
+        "score": 0.31122601493061997,
+        "text": "* Comes with a strong light that you can use to light up your camera shots, and even flash SOS signals (seriously!",
+        "contains_term": true,
+        "senses": [
+          "optical"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "카메라 촬영 대상을 비추고 SOS 신호를 보낼 수 있는 광원을 설명한다. 광센서에 관한 언급은 없다."
+      },
+      {
+        "rank": 3,
+        "doc_id": "amazon-0660",
+        "score": 0.3021709771564862,
+        "text": "It felt too light and \"tinny.\".",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "손에 느껴지는 제품이 너무 가볍고 싸구려 같은 인상을 준다고 한다. 빛의 세기를 설명하지 않는다."
+      },
+      {
+        "rank": 4,
+        "doc_id": "amazon-0112",
+        "score": 0.2773944058985366,
+        "text": "This phone is slim and light and the display is beautiful.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "얇고 가벼운 휴대전화라고 평가한다. 화면이 아름답다는 말은 별도 평가다."
+      },
+      {
+        "rank": 5,
+        "doc_id": "amazon-0196",
+        "score": 0.2690920683471597,
+        "text": "Light weight, I hardly notice it is there.",
+        "contains_term": true,
+        "senses": [
+          "weight"
+        ],
+        "intents": [
+          "weight"
+        ],
+        "reason_ko": "무게가 가벼워 제품이 있는지 거의 느끼지 못한다고 한다."
+      }
+    ],
+    "free": [
+      {
+        "rank": 1,
+        "doc_id": "amazon-0381",
+        "score": 0.5764635672101438,
+        "text": "Great Hands Free Device.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "좋은 핸즈프리 기기라고 명시한다."
+      },
+      {
+        "rank": 2,
+        "doc_id": "amazon-0259",
+        "score": 0.5280846177156525,
+        "text": "Excellent hands free tool.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "손으로 들 필요가 없는 핸즈프리 도구 자체를 추천한다."
+      },
+      {
+        "rank": 3,
+        "doc_id": "amazon-0104",
+        "score": 0.42864233859701195,
+        "text": "The price was very good and with the free shipping and all it was a good purchase.",
+        "contains_term": true,
+        "senses": [
+          "zero_cost"
+        ],
+        "intents": [
+          "free_shipping"
+        ],
+        "reason_ko": "제품 가격과 더불어 배송비가 무료였다고 명시한다."
+      },
+      {
+        "rank": 4,
+        "doc_id": "amazon-0748",
+        "score": 0.3752844955125406,
+        "text": "This BlueAnt Supertooth hands-free phone speaker is AWESOME.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "블루투스 핸즈프리 전화 스피커를 평가한다."
+      },
+      {
+        "rank": 5,
+        "doc_id": "amazon-0639",
+        "score": 0.30012041404614237,
+        "text": "I used bitpim (a free program you can find on the internet)to transfer data to the phone.The price of the cable was excellent.",
+        "contains_term": true,
+        "senses": [
+          "zero_cost"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "데이터 전송용 프로그램을 무료로 썼다. 케이블 가격은 별도로 칭찬하고 배송비는 언급하지 않는다."
+      }
+    ],
+    "hands free": [
+      {
+        "rank": 1,
+        "doc_id": "amazon-0381",
+        "score": 0.8049520330165914,
+        "text": "Great Hands Free Device.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "좋은 핸즈프리 기기라고 명시한다."
+      },
+      {
+        "rank": 2,
+        "doc_id": "amazon-0259",
+        "score": 0.7373974884349359,
+        "text": "Excellent hands free tool.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "손으로 들 필요가 없는 핸즈프리 도구 자체를 추천한다."
+      },
+      {
+        "rank": 3,
+        "doc_id": "amazon-0748",
+        "score": 0.5240331476356823,
+        "text": "This BlueAnt Supertooth hands-free phone speaker is AWESOME.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "블루투스 핸즈프리 전화 스피커를 평가한다."
+      },
+      {
+        "rank": 4,
+        "doc_id": "amazon-0296",
+        "score": 0.37285455096439823,
+        "text": "This is hands down the best phone I've ever had.",
+        "contains_term": false,
+        "senses": [
+          "none"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "‘hands down’은 단연 최고라는 강조 표현이다. 통화 방식과 가격은 다루지 않는다."
+      },
+      {
+        "rank": 5,
+        "doc_id": "amazon-0868",
+        "score": 0.3627196728111777,
+        "text": "Nice case, feels good in your hands.",
+        "contains_term": false,
+        "senses": [
+          "none"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "케이스를 손에 쥔 느낌을 칭찬한다. 손을 쓰지 않는 기능을 설명하지 않는다."
+      }
+    ],
+    "free shipping": [
+      {
+        "rank": 1,
+        "doc_id": "amazon-0104",
+        "score": 0.6061918086512146,
+        "text": "The price was very good and with the free shipping and all it was a good purchase.",
+        "contains_term": true,
+        "senses": [
+          "zero_cost"
+        ],
+        "intents": [
+          "free_shipping"
+        ],
+        "reason_ko": "제품 가격과 더불어 배송비가 무료였다고 명시한다."
+      },
+      {
+        "rank": 2,
+        "doc_id": "amazon-0114",
+        "score": 0.4226400899662512,
+        "text": "Great product, fast shipping!.",
+        "contains_term": false,
+        "senses": [
+          "none"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "배송이 빨랐다고 평가한다. 배송비가 얼마였는지는 알 수 없다."
+      },
+      {
+        "rank": 3,
+        "doc_id": "amazon-0381",
+        "score": 0.40762129748127973,
+        "text": "Great Hands Free Device.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "좋은 핸즈프리 기기라고 명시한다."
+      },
+      {
+        "rank": 4,
+        "doc_id": "amazon-0826",
+        "score": 0.4015986224497255,
+        "text": "The shipping time was also very quick!",
+        "contains_term": false,
+        "senses": [
+          "none"
+        ],
+        "intents": [
+          "none"
+        ],
+        "reason_ko": "배송 소요 시간이 짧았다고만 한다. 배송 요금은 확인할 수 없다."
+      },
+      {
+        "rank": 5,
+        "doc_id": "amazon-0259",
+        "score": 0.37341221422704346,
+        "text": "Excellent hands free tool.",
+        "contains_term": true,
+        "senses": [
+          "hands_free"
+        ],
+        "intents": [
+          "hands_free"
+        ],
+        "reason_ko": "손으로 들 필요가 없는 핸즈프리 도구 자체를 추천한다."
+      }
+    ]
+  }
+}
